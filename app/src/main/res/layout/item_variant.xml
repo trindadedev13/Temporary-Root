@@ -17,7 +17,7 @@
         android:layout_height="wrap_content"
         android:clickable="false"
         android:focusable="false"
-        android:buttonTint="@color/primary" />
+        android:buttonTint="?colorPrimary" />
 
     <LinearLayout
         android:layout_width="0dp"
@@ -33,7 +33,7 @@
             android:ellipsize="end"
             android:maxLines="1"
             android:textAppearance="@style/TextAppearance.TemporaryRoot.BodyMedium"
-            android:textColor="@color/on_surface" />
+            android:textColor="?colorOnSurface" />
 
         <TextView
             android:id="@+id/variantMeta"
@@ -43,6 +43,6 @@
             android:ellipsize="middle"
             android:maxLines="1"
             android:textAppearance="@style/TextAppearance.TemporaryRoot.BodySmall"
-            android:textColor="@color/on_surface_variant" />
+            android:textColor="?colorOnSurfaceVariant" />
     </LinearLayout>
 </LinearLayout>

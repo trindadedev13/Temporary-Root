@@ -11,7 +11,7 @@ import android.app.Activity;
 import android.os.Handler;
 import android.os.Looper;
 import android.view.View;
-import android.widget.Switch;
+import com.google.android.material.materialswitch.MaterialSwitch;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -56,14 +56,14 @@ public class SettingsActivity extends Activity {
 
         // 1. Launch Manager After Success (Default: TRUE)
         View cardOpenManager = findViewById(R.id.cardOpenManager);
-        Switch switchOpenManager = findViewById(R.id.switchOpenManager);
+        MaterialSwitch switchOpenManager = findViewById(R.id.switchOpenManager);
         switchOpenManager.setChecked(dePrefs.getBoolean(ExploitRunner.PREF_OPEN_MANAGER, true));
         switchOpenManager.setOnCheckedChangeListener((buttonView, isChecked) ->
                 dePrefs.edit().putBoolean(ExploitRunner.PREF_OPEN_MANAGER, isChecked).apply());
 
         // 2. Start at Boot
         View cardBootStart = findViewById(R.id.cardBootStart);
-        Switch switchBootStart = findViewById(R.id.switchBootStart);
+        MaterialSwitch switchBootStart = findViewById(R.id.switchBootStart);
         int bootState = ctx.getPackageManager().getComponentEnabledSetting(bootReceiver);
         switchBootStart.setChecked(bootState == PackageManager.COMPONENT_ENABLED_STATE_ENABLED);
         switchBootStart.setOnCheckedChangeListener((buttonView, isChecked) ->
@@ -75,7 +75,7 @@ public class SettingsActivity extends Activity {
 
         // 3. Auto Soft Reboot
         View cardSoftReboot = findViewById(R.id.cardSoftReboot);
-        Switch switchSoftReboot = findViewById(R.id.switchSoftReboot);
+        MaterialSwitch switchSoftReboot = findViewById(R.id.switchSoftReboot);
         switchSoftReboot.setChecked(dePrefs.getBoolean(ExploitRunner.PREF_SOFT_REBOOT, false));
         switchSoftReboot.setOnCheckedChangeListener((buttonView, isChecked) -> {
             dePrefs.edit().putBoolean(ExploitRunner.PREF_SOFT_REBOOT, isChecked).apply();
@@ -89,7 +89,7 @@ public class SettingsActivity extends Activity {
 
         // 4. Disable KSU Modules
         View cardDisableModules = findViewById(R.id.cardDisableModules);
-        Switch switchDisableModules = findViewById(R.id.switchDisableModules);
+        MaterialSwitch switchDisableModules = findViewById(R.id.switchDisableModules);
         switchDisableModules.setChecked(dePrefs.getBoolean("disable_modules", false));
         switchDisableModules.setOnCheckedChangeListener((buttonView, isChecked) ->
                 dePrefs.edit().putBoolean("disable_modules", isChecked).apply());
@@ -108,7 +108,7 @@ public class SettingsActivity extends Activity {
 
     /** The soft reboot happens at the end of the run, so opening the manager first is pointless. */
     private void syncManagerRow(boolean softReboot) {
-        ((Switch) findViewById(R.id.switchOpenManager)).setEnabled(!softReboot);
+        ((MaterialSwitch) findViewById(R.id.switchOpenManager)).setEnabled(!softReboot);
         findViewById(R.id.cardOpenManager).setAlpha(softReboot ? 0.4f : 1f);
         ((TextView) findViewById(R.id.txtOpenManagerHint)).setText(softReboot
                 ? "Skipped while auto soft reboot is on"

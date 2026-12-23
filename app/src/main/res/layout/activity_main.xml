@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/surface"
+    android:background="?colorSurface"
     android:paddingStart="20dp"
     android:paddingEnd="20dp"
     android:paddingTop="10dp"
@@ -29,7 +29,7 @@
                 android:layout_height="wrap_content"
                 android:text="Temporary Root"
                 android:textAppearance="@style/TextAppearance.TemporaryRoot.HeadlineSmall"
-                android:textColor="@color/on_surface" />
+                android:textColor="?colorOnSurface" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -37,17 +37,17 @@
                 android:layout_marginTop="2dp"
                 android:text="Enhanced build · @BuildBytes"
                 android:textAppearance="@style/TextAppearance.TemporaryRoot.BodySmall"
-                android:textColor="@color/on_surface_variant" />
+                android:textColor="?colorOnSurfaceVariant" />
         </LinearLayout>
 
         <ImageButton
             android:id="@+id/btnSettings"
             android:layout_width="44dp"
             android:layout_height="44dp"
-            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:background="?selectableItemBackgroundBorderless"
             android:contentDescription="Configurations"
             android:src="@drawable/ic_settings"
-            android:tint="@color/primary" />
+            android:tint="?colorPrimary" />
     </LinearLayout>
 
     <ScrollView
@@ -93,7 +93,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:textAppearance="@style/TextAppearance.TemporaryRoot.BodyMedium"
-                        android:textColor="@color/on_surface" />
+                        android:textColor="?colorOnSurface" />
                 </LinearLayout>
             </FrameLayout>
 
@@ -115,7 +115,7 @@
                         android:layout_height="wrap_content"
                         android:text="Root manager"
                         android:textAppearance="@style/TextAppearance.TemporaryRoot.LabelLarge"
-                        android:textColor="@color/primary" />
+                        android:textColor="?colorPrimary" />
 
                     <Spinner
                         android:id="@+id/spinnerSuManager"
@@ -191,16 +191,16 @@
                             android:layout_weight="1"
                             android:text="Vulnerability"
                             android:textAppearance="@style/TextAppearance.TemporaryRoot.LabelLarge"
-                            android:textColor="@color/primary" />
+                            android:textColor="?colorPrimary" />
 
                         <ImageButton
                             android:id="@+id/btnVulnerabilityInfo"
                             android:layout_width="34dp"
                             android:layout_height="34dp"
-                            android:background="?android:attr/selectableItemBackgroundBorderless"
+                            android:background="?selectableItemBackgroundBorderless"
                             android:contentDescription="Vulnerability info"
                             android:src="@drawable/ic_info"
-                            android:tint="@color/on_surface_variant" />
+                            android:tint="?colorOnSurfaceVariant" />
                     </LinearLayout>
 
                     <LinearLayout
@@ -226,7 +226,7 @@
                             android:layout_height="20dp"
                             android:contentDescription="Choose vulnerability"
                             android:src="@drawable/ic_expand_more"
-                            android:tint="@color/on_surface_variant" />
+                            android:tint="?colorOnSurfaceVariant" />
                     </LinearLayout>
 
                     <TextView
@@ -238,7 +238,7 @@
                         android:lineSpacingExtra="2dp"
                         android:text="Best run: fresh reboot, phone cool and idle, 50%+ battery, battery saver off, this app in front, screen untouched. The estimate above measures exactly these."
                         android:textAppearance="@style/TextAppearance.TemporaryRoot.BodySmall"
-                        android:textColor="@color/on_surface_variant"
+                        android:textColor="?colorOnSurfaceVariant"
                         android:visibility="gone" />
                 </LinearLayout>
             </FrameLayout>
@@ -295,17 +295,17 @@
                             android:layout_weight="1"
                             android:text="Console log"
                             android:textAppearance="@style/TextAppearance.TemporaryRoot.LabelLarge"
-                            android:textColor="@color/on_surface_variant" />
+                            android:textColor="?colorOnSurfaceVariant" />
 
                         <ImageButton
                             android:id="@+id/btnShowLogs"
                             android:layout_width="28dp"
                             android:layout_height="28dp"
                             android:layout_marginEnd="6dp"
-                            android:background="?android:attr/selectableItemBackgroundBorderless"
+                            android:background="?selectableItemBackgroundBorderless"
                             android:contentDescription="Saved logs"
                             android:src="@drawable/ic_logs"
-                            android:tint="@color/on_surface_variant" />
+                            android:tint="?colorOnSurfaceVariant" />
 
                         <ImageView
                             android:id="@+id/btnToggleLog"
@@ -313,7 +313,7 @@
                             android:layout_height="20dp"
                             android:contentDescription="Toggle log view"
                             android:src="@drawable/ic_expand_more"
-                            android:tint="@color/on_surface_variant" />
+                            android:tint="?colorOnSurfaceVariant" />
                     </LinearLayout>
 
                     <LinearLayout

@@ -94,5 +94,6 @@ androidComponents {
 
 dependencies {
     implementation("androidx.core:core:1.15.0")
+    implementation("com.google.android.material:material:1.14.0")
     implementation(project(":profile-core"))
 }

@@ -34,7 +34,7 @@
             android:ellipsize="end"
             android:maxLines="1"
             android:textAppearance="@style/TextAppearance.TemporaryRoot.TitleSmall"
-            android:textColor="@color/on_surface" />
+            android:textColor="?colorOnSurface" />
 
         <TextView
             android:id="@+id/subtitleApp"
@@ -44,7 +44,7 @@
             android:ellipsize="end"
             android:maxLines="1"
             android:textAppearance="@style/TextAppearance.TemporaryRoot.BodySmall"
-            android:textColor="@color/on_surface_variant" />
+            android:textColor="?colorOnSurfaceVariant" />
     </LinearLayout>
 
     <ImageView
@@ -55,5 +55,5 @@
         android:layout_centerVertical="true"
         android:contentDescription="Expand"
         android:src="@drawable/ic_expand_more"
-        android:tint="@color/on_surface_variant" />
+        android:tint="?colorOnSurfaceVariant" />
 </RelativeLayout>
