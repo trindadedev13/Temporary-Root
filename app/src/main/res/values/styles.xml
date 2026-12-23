@@ -42,7 +42,7 @@
     </style>
     <style name="Btn.Tonal">
         <item name="android:background">@drawable/bg_btn_tonal</item>
-        <item name="android:textColor">@color/on_secondary_container</item>
+        <item name="android:textColor">?colorOnSecondaryContainer</item>
     </style>
     <style name="Btn.Text">
         <item name="android:background">?selectableItemBackground</item>
